@@ -10,3 +10,27 @@ This document contains the overview of the architecture of the [Differential Evo
 For further details about the project requirements, consult the [Readme](https://github.com/ZsoltF6/DoItYourself-ubbse2016/blob/master/README.md) page of the project.
 
 ## **Process topology**
+
+The following diagram lays out the process topology of the project:
+
+-- diagram --
+
+### Processes
+
+The project consists of the following processes:
+
+## Communication between processes
+
+The processes communicate using the following protocols:
+
+# Components
+
+The following diagram presents the main components per process:
+
+-- UML diagram
+
+The components' descriptions:
+
+-- Leiras
+
+# Significant decisions:
