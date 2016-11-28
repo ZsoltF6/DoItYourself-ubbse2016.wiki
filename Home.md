@@ -19,6 +19,8 @@ The following diagram lays out the process topology of the project:
 
 The project consists of the following processes:
 
+-- Folyamatok
+
 ## Communication between processes
 
 The processes communicate using the following protocols:
