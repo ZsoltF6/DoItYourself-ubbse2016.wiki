@@ -34,3 +34,5 @@ The components' descriptions:
 -- Leiras
 
 # Significant decisions:
+
+-- Hasznalt technologiak
