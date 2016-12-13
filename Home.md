@@ -33,8 +33,20 @@ The following diagram presents the main components per process:
 
 The components' descriptions:
 
--- Leiras
-
+Components: - GUI 
+            - DE
+The GUI component creates relation between the User Interface and the Algorytmhs.
+Also it gets the Standard User Input.
+The DE component follows the steps of the Differential Evolution Algorythm thus calculating the evolution of the population.
+The DE algorithm can calculate the evolution of the population using some user defined functions too.
 # Significant decisions:
 
--- Hasznalt technologiak
+* Used Technologie: Java
+
+* Web application vs Desktop application: Desktop Application
+
+* Operation System Dependencie: No Dependencies
+
+* Databeses Usages: NO
+
+* Enterprise Dependencies: NO
