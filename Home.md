@@ -29,7 +29,7 @@ The processes communicate using the following protocols:
 
 The following diagram presents the main components per process:
 
-![](http://www.kephost.com/image/vln2)
+![](http://www.kephost.com/images/2016/12/13/UML.jpg)
 
 The components' descriptions:
 
