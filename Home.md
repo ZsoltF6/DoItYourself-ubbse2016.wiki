@@ -13,7 +13,7 @@ For further details about the project requirements, consult the [Readme](https:/
 
 The following diagram lays out the process topology of the project:
 
--- diagram --
+![](http://www.kephost.com/images/2016/12/14/topology.jpg)
 
 ### Processes
 
