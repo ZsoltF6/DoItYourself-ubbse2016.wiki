@@ -15,12 +15,6 @@ The following diagram lays out the process topology of the project:
 
 ![](http://www.kephost.com/images/2016/12/14/topology.jpg)
 
-### Processes
-
-The project consists of the following processes:
-
--- Folyamatok
-
 ## Communication between processes
 
 The processes communicate using the following protocols:
