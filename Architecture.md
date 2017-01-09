@@ -16,14 +16,14 @@ The following diagram lays out the process topology of the project:
 ## Processes
 
 The project consists of the following processes:
-1. Backend - DE algorithm ( java code )
-2. Frontend - GUI 
+* 1. Backend - DE algorithm ( java code )
+* 2. Frontend - GUI 
 
 ## Communication between processes
 
 The processes communicate using the following protocols:
- -> The Backend uses Jar protocols
- -> The GUI uses swing protocols
+* -> The Backend uses Jar protocols
+* -> The GUI uses swing protocols
 
 # Components
 
