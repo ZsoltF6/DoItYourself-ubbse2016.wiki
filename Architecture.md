@@ -13,9 +13,17 @@ The following diagram lays out the process topology of the project:
 
 ![](http://www.kephost.com/images/2016/12/14/topology.jpg)
 
+## Processes
+
+The project consists of the following processes:
+1. Backend - DE algorithm ( java code )
+2. Frontend - GUI 
+
 ## Communication between processes
 
 The processes communicate using the following protocols:
+ -> The Backend uses Jar protocols
+ -> The GUI uses swing protocols
 
 # Components
 
@@ -42,3 +50,7 @@ The DE algorithm can calculate the evolution of the population using some user d
 * Databeses Usages: NO
 
 * Enterprise Dependencies: NO
+
+* Host code open-source on gitHub
+
+* Use git as version control system
