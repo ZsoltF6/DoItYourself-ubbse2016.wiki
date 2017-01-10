@@ -1,7 +1,3 @@
-Welcome to the DoItYourself-ubbse2016 wiki!
-
-# Design
-
 Welcome to the design page of the [Differential Evolution](https://github.com/ZsoltF6/DoItYourself-ubbse2016) project. This project is an example for software engineering steps and is intended for curricular use only.
 
 ## **Document scope**
