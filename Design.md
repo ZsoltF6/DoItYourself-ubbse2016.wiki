@@ -13,4 +13,4 @@
 * Describe the scenario and refer to it's _user story number from your backlog_
 * **Create a sequence diagram for this scenario** The diagram should contain classes from your class-diagram above. and the actor should be the role used in the user-story.
 
-Create at least the impleentation of the scenarios presented above, make sure they are commited on git.
+Create at least the implementation of the scenarios presented above, make sure they are commited on git.
